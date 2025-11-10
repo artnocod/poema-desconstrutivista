@@ -1,0 +1,126 @@
+/* Base page styling */
+html, body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #111111;
+  color: #f4f3ee;
+  /* Enable full-page snap scrolling on the document */
+  scroll-snap-type: y mandatory;
+}
+
+/* Centered fixed overlay for the poem text */
+#poem-overlay {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  pointer-events: none; /* poem is display-only */
+}
+
+#poem {
+  max-width: 780px;
+  padding: 3rem;
+  text-align: center;
+  white-space: pre-wrap; /* keep spaces/newlines */
+  font-family: "Courier New", Courier, "Nimbus Mono L", monospace; /* monospaced serif-like */
+  font-size: 36px;
+  line-height: 1.7;
+}
+
+/* Positioned mode: allow arbitrary placement while staying responsive */
+#poem.positioned {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  max-width: none;
+  padding: 0;
+  text-align: left; /* positioning handles layout */
+}
+.token {
+  position: absolute;
+  /* Use percentages so layout scales for any screen size */
+  transform: translate(-50%, -50%); /* default anchor center; can be overridden */
+  white-space: pre; /* keep any spaces/newlines in tokens */
+  
+}
+.token[data-anchor="top-left"] { transform: translate(0%, 0%); }
+.token[data-anchor="top"] { transform: translate(-50%, 0%); }
+.token[data-anchor="top-right"] { transform: translate(-100%, 0%); }
+.token[data-anchor="left"] { transform: translate(0%, -50%); }
+.token[data-anchor="center"] { transform: translate(-50%, -50%); }
+.token[data-anchor="right"] { transform: translate(-100%, -50%); }
+.token[data-anchor="bottom-left"] { transform: translate(0%, -100%); }
+.token[data-anchor="bottom"] { transform: translate(-50%, -100%); }
+.token[data-anchor="bottom-right"] { transform: translate(-100%, -100%); }
+
+/* Each scroll section fills the viewport and snaps into place */
+.section {
+  height: 100vh;
+  scroll-snap-align: start;
+  scroll-snap-stop: always; /* Ensure snapping stops at each section for a snappier feel */
+}
+.section.buffer {
+  /* visually identical to background; acts as reading pause */
+  background: transparent;
+}
+.section.stage {
+  /* invisible marker that triggers animation when entering viewport */
+  background: transparent;
+}
+
+/* Character spans for per-letter fades */
+.char {
+  position: relative; /* enable overlay pseudo-element for crossfade */
+  display: inline-block; /* allow opacity transitions */
+  opacity: 1;
+  transition: opacity var(--fade-ms, 500ms) ease-in-out;
+  font-kerning: none; /* Disable font kerning to prevent gaps */
+  text-rendering: optimizeSpeed; /* Optimize for speed over precision */
+  vertical-align: baseline; /* Ensure consistent vertical alignment */
+  line-height: 1; /* Reset line-height to prevent gaps */
+  
+}
+.char.fade-out {
+  opacity: 0;
+}
+.char.fade-in {
+  opacity: 1;
+}
+
+/* Token containers can also fade in/out when added or removed in layout mode */
+.token {
+  opacity: 1;
+  transition: opacity var(--fade-ms, 500ms) ease-in-out;
+}
+.token.fade-out {
+  opacity: 0;
+}
+.token.fade-in {
+  opacity: 1;
+}
+
+/* Crossfade overlay for simultaneous, smoother swaps */
+.char.crossfade::after {
+  content: attr(data-next-ch);
+  position: absolute;
+  left: -0.5px; /* Slight left adjustment to cover gaps */
+  top: -1px; /* Move up 1px to cover ascender area */
+  width: calc(100% + 1px); /* Slightly wider to cover gaps */
+  height: calc(100% + 2px); /* Make taller to cover ascender and any gap above */
+  opacity: 0;
+  transition: opacity var(--fade-ms, 500ms) ease-in-out;
+  pointer-events: none; /* ensure overlay doesn't affect layout or interaction */
+  transform: translateZ(0); /* Force GPU layer to prevent subpixel gaps */
+  overflow: hidden; /* Hide any overflow */
+}
+.char.crossfade.crossfade-on::after {
+  opacity: 1; /* overlay fades in while original fades out */
+}
+
+/* Optional helper: subtly dim during animation to suggest change */
+#poem.animating {
+  filter: contrast(0.98);
+}

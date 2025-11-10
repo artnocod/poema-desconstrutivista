@@ -1,0 +1,30 @@
+{
+  "title": "Poem Page",
+  "settings": {
+    "fontFamily": "\"Courier New\", Courier, \"Nimbus Mono L\", monospace",
+    "fontSize": "18px",
+    "lineHeight": 1.4,
+    "maxWidth": "546px",
+    "padding": "4.1rem",
+    "staggerMs": 0,
+    "fadeOutMs": 200,
+    "fadeInMs": 100,
+    "crossfadeMs": 100,
+    "order": "all-at-once",
+    "bufferSections": 0
+  },
+  "stages": [
+    {
+      "text": "lorem ipsum dolor sit amet, consectetur * *, * ** ******* ****** incididunt ut labore et dolore magna aliqua. ut enim ad * *, quis nostrud * ullamco * **** ** aliquip ex ** commodo *. **** aute irure dolor in reprehenderit in ********* velit esse cillum dolore eu fugiat * pariatur. excepteur sint occaecat * non *, sunt * culpa qui * ******** mollit anim id est *******. ****/* ****/nm ***** sit amet, *****/nctetur adipiscing elit, sed do eiusmod tempor ********** ut labore et dolore magna aliqua. ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. * aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat ***** ********. excepteur sint occaecat cupidatat non *, **** in culpa qui officia deserunt mollit anim id * laborum. lorem ipsum * sit amet, consectetur ********** elit, sed do * tempor incididunt * labore et dolore magna ******. ut"
+    },
+    {
+      "text": "lorem ipsum dolor sit amet, consectetur * *, * ** ******* ****** incididunt ut labore et dolore magna aliqua. ut enim ad * *, quis nostrud * ullamco * **** ** aliquip ex ** commodo *. **** aute irure dolor in reprehenderit in ********* velit esse cillum dolore eu fugiat * pariatur. excepteur sint occaecat * non *, sunt * culpa qui * deserunt mollit anim id est *******. lore/* ****/nm ***** sit amet, *****/nctetur adipiscing elit, sed do eiusmod tempor ********** ut labore et dolore magna aliqua. ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. * aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla ********. excepteur sint occaecat cupidatat non *, sunt in culpa qui officia deserunt mollit anim id * laborum. lorem ipsum * sit amet, consectetur adipiscing elit, sed do * tempor incididunt * labore et dolore magna ******. ut"
+    },
+    {
+      "text": "lorem ipsum dolor sit amet, consectetur * *, * ** eiusmod tempor incididunt ut labore et dolore magna aliqua. ut enim ad * *, quis nostrud * ullamco * **** ut aliquip ex ** commodo *. **** aute irure dolor in reprehenderit in ********* velit esse cillum dolore eu fugiat * pariatur. excepteur sint occaecat * non *, sunt * culpa qui * deserunt mollit anim id est laborum. lore/* ****/nm dolor sit amet, *****/nctetur adipiscing elit, sed do eiusmod tempor ********** ut labore et dolore magna aliqua. ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. * aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla ********. excepteur sint occaecat cupidatat non *, sunt in culpa qui officia deserunt mollit anim id * laborum. lorem ipsum * sit amet, consectetur adipiscing elit, sed do * tempor incididunt * labore et dolore magna ******. ut"
+    },
+    {
+      "text": "lorem ipsum dolor sit amet, consectetur * *, * ** eiusmod tempor incididunt ut labore et dolore magna aliqua. ut enim ad * *, quis nostrud * ullamco * nisi ut aliquip ex ea commodo *. **** aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat * pariatur. excepteur sint occaecat * non *, sunt * culpa qui * deserunt mollit anim id est laborum. lore/* ****/nm dolor sit amet, *****/nctetur adipiscing elit, sed do eiusmod tempor ********** ut labore et dolore magna aliqua. ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. * aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. excepteur sint occaecat cupidatat non *, sunt in culpa qui officia deserunt mollit anim id * laborum. lorem ipsum * sit amet, consectetur adipiscing elit, sed do * tempor incididunt * labore et dolore magna aliqua. ut"
+    }
+  ]
+}
